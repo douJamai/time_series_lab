@@ -1,0 +1,38 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore RAW datasets (very heavy!)
+Datasets/
+data/raw/
+*.csv
+*.zip
+
+# But allow reduced datasets if needed
+!data/processed/*.csv
+
+# Ignore trained deep learning models
+*.h5
+*.keras
+*.hdf5
+*.pt
+*.pth
+*.pkl
+*.bin
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+.vscode/
